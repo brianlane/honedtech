@@ -27,17 +27,17 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.1",
-    "astro": "^7.3.8"
+    "astro": "^7.5.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.11",
-    "@astrojs/sitemap": "^3.7.4",
-    "@types/node": "^26.6.5",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.8",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^4.1.10",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^4.1.10",
-    "wrangler": "^4.150.0"
+    "wrangler": "^4.173.1"
   },
   "overrides": {
     "sharp": "^0.35.4",
